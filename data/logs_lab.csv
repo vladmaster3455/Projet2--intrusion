@@ -1,0 +1,31 @@
+category,log
+auth-failure,[Mon Apr 01 11:02:10 2024] sshd[2294]: Failed password for root from 185.199.12.30 port 42311 ssh2
+auth-failure,[Mon Apr 01 11:03:44 2024] sshd[2297]: Invalid user admin from 23.91.44.12 port 59212
+auth-failure,[Mon Apr 01 11:08:05 2024] ftp: login incorrect for user backup from 74.33.140.8
+normal-access,[Mon Apr 01 12:02:10 2024] nginx: 200 GET /portal/home by user employee12
+normal-access,[Mon Apr 01 12:05:20 2024] app: successful oauth token refresh for user samira
+normal-access,[Mon Apr 01 12:11:53 2024] gateway: allowed request from internal subnet 10.21.5.20
+port-scan,[Mon Apr 01 13:01:10 2024] firewall: scan detected src 90.12.33.2 touched 67 ports in 30s
+port-scan,[Mon Apr 01 13:02:57 2024] ids: syn sweep from 112.45.201.90 over range 20-1024
+port-scan,[Mon Apr 01 13:04:14 2024] netmon: host 51.210.4.11 probing sequential tcp ports
+malware-alert,[Mon Apr 01 14:00:07 2024] edr: suspicious powershell download cradle blocked
+malware-alert,[Mon Apr 01 14:01:31 2024] av: trojan signature matched in attachment invoice_2024.zip
+malware-alert,[Mon Apr 01 14:03:42 2024] endpoint: process attempted ransomware-like file rename burst
+auth-failure,[Mon Apr 01 15:22:09 2024] sshd[8892]: Failed password for root from 176.88.19.21 port 36691 ssh2
+normal-access,[Mon Apr 01 15:23:44 2024] nginx: 200 GET /api/health from monitoring probe
+port-scan,[Mon Apr 01 15:27:30 2024] firewall: horizontal scan from 210.9.44.2 against dmz subnet
+malware-alert,[Mon Apr 01 15:31:11 2024] edr: macro-enabled document spawned cmd and wscript chain
+auth-failure,[Mon Apr 01 16:10:04 2024] vpn: repeated login failures user finance-admin from 44.201.11.2
+normal-access,[Mon Apr 01 16:18:36 2024] app: user nadia completed password reset with mfa
+auth-failure,[Mon Apr 01 16:40:22 2024] sshd[9001]: authentication failure for deploy from 188.7.22.55
+port-scan,[Mon Apr 01 16:43:08 2024] ids: udp scan pattern from 200.44.80.3 to dns service
+malware-alert,[Mon Apr 01 16:55:49 2024] av: malicious script quarantined from temp folder
+normal-access,[Mon Apr 01 17:04:42 2024] gateway: allowed business app call from known partner ip
+malware-alert,[Mon Apr 01 17:22:17 2024] endpoint: suspicious privilege escalation attempt denied
+port-scan,[Mon Apr 01 17:39:31 2024] netmon: abnormal connection fan-out from 95.62.15.8
+auth-failure,[Mon Apr 01 17:52:40 2024] sshd[9444]: invalid credentials for user oracle from 91.201.13.7
+normal-access,[Mon Apr 01 18:01:09 2024] nginx: 304 GET /assets/main.css from browser client
+malware-alert,[Mon Apr 01 18:10:54 2024] edr: payload execution blocked in office child process
+port-scan,[Mon Apr 01 18:16:03 2024] firewall: burst scan source 140.44.11.98 destination web tier
+normal-access,[Mon Apr 01 18:33:28 2024] app: successful checkout transaction id tx-447913
+malware-alert,[Mon Apr 01 18:41:10 2024] av: worm-like propagation attempt detected on host ws-17
